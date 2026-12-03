@@ -34,7 +34,8 @@ I designed, built, deployed, and maintain the product end to end.
 | --- | --- |
 | Application | React Native, Expo, TypeScript |
 | Navigation and UI | Expo Router, React Native Reanimated |
-| Data and state | TanStack Query, Supabase |
+| Data and state | AsyncStorage |
+| Backend | Node.js, Express, MongoDB |
 | Platform security | Expo SecureStore |
 | Subscriptions | RevenueCat |
 | Distribution | Apple App Store, Google Play Store |
@@ -49,6 +50,9 @@ The calculation layer is shared and contract-checked across supported platforms.
 - Live exchange-rate architecture designed for low cost and resilience
 
 ## More
+
+For journaling, live sync, and review, see [Forexizer Journal](https://github.com/matteodevenuto/forexizer-journal).
+
 
 [Product page](https://forexizer.app/calculator) · [Full case study](https://matteodevenuto.com/projects/forexizer) · [Video demo](https://www.youtube.com/watch?v=URG3n68VCOc)
 
