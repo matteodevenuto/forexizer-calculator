@@ -34,7 +34,7 @@ I designed, built, deployed, and maintain the product end to end.
 | --- | --- |
 | Application | React Native, Expo, TypeScript |
 | Navigation and UI | Expo Router, React Native Reanimated |
-| Data and state | TanStack Query |
+| Data and state | AsyncStorage |
 | Backend | Node.js, Express, MongoDB |
 | Platform security | Expo SecureStore |
 | Subscriptions | RevenueCat |
